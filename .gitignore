@@ -42,3 +42,11 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+.fvm/flutter_sdk
+.dart_tool/
+build/
+.android/
+.ios/
+.idea/
+.packages
+pubspec.lock
